@@ -54,7 +54,7 @@ author_profile: true
 <li class="publication">
   <a class="paper-title" href="https://doi.org/10.3368/jhr.1123-13256R2" target="_blank">
     Peer Effects in Labor Market Training</a>.<br>
-  <span class="journal">Journal of Human Resources</span> (2028, published online before print).<br>
+  <span class="journal">Journal of Human Resources</span> (2026, published online before print).<br>
   <span class="coauthors">
     With <a href="https://wwz.unibas.ch/en/persons/ulrike-unterhofer/" target="_blank">Ulrike Unterhofer</a>.
   </span>
