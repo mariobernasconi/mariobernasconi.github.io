@@ -149,7 +149,7 @@ author_profile: true
 <li class="publication">
   <strong>Family Time Allocations over the Last Half Century.</strong><br>
   <span class="coauthors">
-    With <a href="https://www.theloudis.net/home.html" target="_blank">Alexandros Theloudis</a>.
+    With <a href="https://www.theloudis.net" target="_blank">Alexandros Theloudis</a>.
   </span>
 </li>
 
