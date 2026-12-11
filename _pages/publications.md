@@ -46,6 +46,8 @@ author_profile: true
 
 .journal {
   font-style: italic;
+  color: #111;        /* near-black instead of the theme's grey */
+  font-weight: 500;   /* optional: slightly heavier so it stands out more */
 }
 </style>
 
