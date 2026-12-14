@@ -120,6 +120,7 @@ author_profile: true
 <li class="publication">
   <a class="paper-title" href="/files/Anticipatory Responses and Coordinated Bidding in the Colombian Wholesale Energy Market.pdf" target="_blank">
     Anticipatory Responses and Coordinated Bidding in the Colombian Wholesale Energy Market</a>.<br>
+  <span class="journal">Review of Economics and Statistics.</span><br>
   <span class="coauthors">
     With
     <a href="https://espinomics.wixsite.com/mespinosa" target="_blank">Miguel Espinosa</a>,
